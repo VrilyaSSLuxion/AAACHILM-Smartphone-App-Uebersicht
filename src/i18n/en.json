@@ -379,6 +379,7 @@
   "subs.icsDone": "Calendar file with {n} event(s) saved – open it and your calendar will import it.",
   "subs.icsNone": "No subscription has a date – enter a debit day first.",
   "subs.icsNoDate": "This subscription has no debit day or renewal date.",
+  "subs.toCalShort": "📅 Calendar",
   "subs.list": "All subscriptions",
   "subs.add": "Add subscription",
   "subs.new": "New subscription",

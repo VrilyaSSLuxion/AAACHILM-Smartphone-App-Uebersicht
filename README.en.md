@@ -4,7 +4,7 @@
 <p align="center"><b>Aegis · Arca · Atlas · Codex · Hermes · Index · Ledger · Mobilis</b><br>
 Which apps do I really need – on which phone, how well do they run, how full is the storage, which subscriptions are running?</p>
 
-<p align="center"><a href="https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/"><b>▶ Open the app</b></a> · <a href="versionen/v3/AAACHILM-v3.html">⬇ Offline file v3</a> · <a href="README.md">Deutsch</a></p>
+<p align="center"><a href="https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/"><b>▶ Open the app</b></a> · <a href="versionen/v4/AAACHILM-v4.html">⬇ Offline file v4</a> · <a href="README.md">Deutsch</a></p>
 
 ## What it does
 - **Apps:** global list in collapsible tabs, status, cost, login checklist, privacy level; per device: installed, performance, storage used, and a **warning** if an app needs a newer OS than the device can get.
@@ -20,7 +20,8 @@ More screenshots: see [README.md](README.md#vorschau).
 ## Versions
 | Version | Date | Online | Download |
 |---|---|---|---|
-| **v3** | 2026-12-07 | [open](https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/v3/) | [AAACHILM-v3.html](versionen/v3/AAACHILM-v3.html) |
+| **v4** | 2026-12-07 | [open](https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/v4/) | [AAACHILM-v4.html](versionen/v4/AAACHILM-v4.html) |
+| v3 | 2026-12-07 | [open](https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/v3/) | [AAACHILM-v3.html](versionen/v3/AAACHILM-v3.html) |
 | v2 | 2026-12-07 | [open](https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/v2/) | [AAACHILM-v2.html](versionen/v2/AAACHILM-v2.html) |
 | v1 | 2026-12-07 | [open](https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/v1/) | [AAACHILM-v1.html](versionen/v1/AAACHILM-v1.html) |
 

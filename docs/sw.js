@@ -3,9 +3,9 @@
  *
  * Macht die App offline-fähig: alle Dateien werden beim Installieren zwischengespeichert.
  * Strategie: erst Netz (damit Updates ankommen), bei fehlendem Netz der Zwischenspeicher.
- * 3 wird von tools/build.mjs ersetzt → neue Version = neuer Zwischenspeicher.
+ * 4 wird von tools/build.mjs ersetzt → neue Version = neuer Zwischenspeicher.
  */
-const CACHE = 'aaachilm-v3';
+const CACHE = 'aaachilm-v4';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {

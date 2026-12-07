@@ -140,10 +140,15 @@ select.perf.ok{border-color:var(--ok);color:var(--ok)}select.perf.warn{border-co
 .due-list li.soon{color:var(--warn);font-weight:600}
 tr.inactive{opacity:.55}
 /* v2: Aktions-Knöpfe in Tabellen umbrechen statt abschneiden */
-.acts{display:flex;flex-direction:column;align-items:stretch;gap:6px}
-.acts .btn{justify-content:center;white-space:normal;text-align:center;line-height:1.25}
-.acts-cell{width:1%}
+/* v4: Knöpfe wieder nebeneinander und schmal; dafür ist die Aktionen-Spalte so breit wie alle drei Knöpfe,
+   die übrigen Spalten (Überschriften, Datum) brechen dafür um */
+.acts{display:flex;flex-wrap:wrap;gap:6px}
+.acts-cell{width:1%;min-width:max-content}
+.acts-cell .acts{flex-wrap:nowrap}
 .vtbl.subs-tbl th{white-space:normal;vertical-align:bottom}
+.vtbl.subs-tbl td{font-size:13px}
+.vtbl.subs-tbl th,.vtbl.subs-tbl td{padding:7px 5px}
+.acts-cell .btn.sm{padding:4px 9px}
 .scrollx{padding-bottom:2px}
 /* ---------- Tabellen ---------- */
 .scrollx{overflow:auto;border-radius:10px}

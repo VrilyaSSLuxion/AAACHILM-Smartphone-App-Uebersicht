@@ -379,6 +379,7 @@
   "subs.icsDone": "Kalenderdatei mit {n} Termin(en) gespeichert – bitte öffnen, dann übernimmt der Kalender sie.",
   "subs.icsNone": "Kein Abo hat ein Datum – erst Abbuchungstag eintragen.",
   "subs.icsNoDate": "Für dieses Abo fehlt der Abbuchungstag bzw. das Verlängerungsdatum.",
+  "subs.toCalShort": "📅 Kalender",
   "subs.list": "Alle Abos",
   "subs.add": "Abo hinzufügen",
   "subs.new": "Neues Abo",

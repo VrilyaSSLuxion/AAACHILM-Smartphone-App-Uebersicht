@@ -68,7 +68,7 @@ export class SubscriptionsView {
         // v2: Knöpfe brechen bei wenig Platz in die nächste Zeile um, statt rechts abgeschnitten zu werden
         h('td', { class: 'acts-cell' }, h('div', { class: 'acts' },
           btn('common.edit', () => this.editSub(s.id), { kind: 'ghost', small: true }),
-          calOn ? btn('common.toCalendar', () => { const n = ctx.subCtl.downloadIcs(s.id); if (!n) toast(t('subs.icsNoDate'), 'err'); }, { kind: 'ghost', small: true, titleKey: 'info.subs.ics' }) : null,
+          calOn ? btn('subs.toCalShort', () => { const n = ctx.subCtl.downloadIcs(s.id); if (!n) toast(t('subs.icsNoDate'), 'err'); }, { kind: 'ghost', small: true, titleKey: 'info.subs.ics' }) : null,
           btn('common.delete', () => this.deleteSub(s.id), { kind: 'danger', small: true }))))))));
   }
 
