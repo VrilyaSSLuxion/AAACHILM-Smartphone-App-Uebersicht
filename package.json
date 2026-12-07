@@ -1,0 +1,17 @@
+{
+  "name": "aaachilm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AAACHILM – Smartphone-App-Übersicht (Web-App/PWA, offline als einzelne HTML-Datei)",
+  "scripts": {
+    "logo": "node tools/make-logo.mjs",
+    "check-i18n": "node tools/check-i18n.mjs",
+    "test": "node tests/run-tests.mjs",
+    "build": "node tools/make-logo.mjs && node tools/check-i18n.mjs && node tools/build.mjs",
+    "release": "node tools/make-logo.mjs && node tools/check-i18n.mjs && node tools/build.mjs --release",
+    "screenshots": "node tools/make-screenshots.mjs",
+    "private-import": "node tools/make-private-import.mjs",
+    "build-privat": "node tools/build.mjs --privat"
+  }
+}

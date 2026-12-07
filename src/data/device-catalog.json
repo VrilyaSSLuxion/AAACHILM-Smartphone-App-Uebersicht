@@ -1,0 +1,38 @@
+{
+  "_hinweis": "Eingebaute Geräteliste (Startwerte). Füllt nur LEERE Felder eines Geräts. Werte ohne Gewähr – bitte prüfen. Erweiterbar: einfach weitere Einträge im gleichen Format ergänzen.",
+  "devices": [
+    {
+      "catalogId": "samsung-galaxy-a11", "label": "Samsung Galaxy A11 (SM-A115F)",
+      "maker": "Samsung", "model": "Galaxy A11", "os": "android",
+      "specs": { "memoryType": "eMMC", "port": "USB-C 2.0", "wiredW": 15, "cooling": "none", "headphoneJack": true },
+      "ram": { "physicalGb": 2, "virtualAvailable": true, "virtualStepsGb": [2, 4] },
+      "battery": { "typicalMah": 4000, "minMah": 3900 },
+      "charger": { "volt": 9, "amp": 1.67 },
+      "software": { "skin": "One UI Core", "maxOsVersion": "12" },
+      "sdSlot": { "present": true, "maxGb": 512 },
+      "internal": { "totalGb": 32 }
+    },
+    {
+      "catalogId": "nubia-redmagic-12-pro", "label": "Nubia RedMagic 12 Pro",
+      "maker": "Nubia", "model": "RedMagic 12 Pro", "os": "android",
+      "specs": { "chip": "Snapdragon 8 Elite Extreme Gen 6", "memoryType": "UFS 4.1 Pro", "ipRatings": ["IP68", "IP69"], "ipNote": "Lüfter separat IPX8", "port": "USB-C", "wiredW": 80, "wireless": true, "wirelessW": 80, "cooling": "liquidFan" },
+      "ram": { "physicalGb": 16 },
+      "software": { "skin": "RedMagic OS" },
+      "sdSlot": { "present": false }
+    },
+    {
+      "catalogId": "sony-xperia-1-viii", "label": "Sony Xperia 1 VIII",
+      "maker": "Sony", "model": "Xperia 1 VIII", "os": "android",
+      "specs": { "chip": "Snapdragon 8 Elite Gen 5", "headphoneJack": true, "cooling": "none" },
+      "sdSlot": { "present": true, "maxGb": 2000 }
+    },
+    {
+      "catalogId": "apple-iphone-x", "label": "Apple iPhone X",
+      "maker": "Apple", "model": "iPhone X", "os": "ios",
+      "specs": { "ipRatings": ["IP67"], "port": "Lightning", "headphoneJack": false, "wireless": true },
+      "ram": { "physicalGb": 3, "virtualAvailable": false },
+      "software": { "maxOsVersion": "16" },
+      "sdSlot": { "present": false }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+/* themes.css – Farbwelten. Standard: Schwarz · Violett (Cooler-Master-Lila #84329B) · Gold (echtes Gold, kein Gelb).
+   Weitere Farbwelten wie im Argos Tracker (Gold·Violett, Gold·Grau, Klassisch hell).
+   Akzent-Rot aus ABEM Vault (#9c0f1c, #DC143C) nur für Gefahr/Löschen. */
+:root,[data-theme="schwarz_violett"]{
+  --bg:#0a090c;--side:#0e0d12;--card:#141218;--card2:#1c1922;--line:#2e2a36;--line-gold:#6b5418;
+  --text:#ecebf2;--muted:#a19dae;--gold:#d4a017;--gold-2:#ecc455;--gold-soft:rgba(212,160,23,.12);
+  --violet:#84329B;--violet-2:#c58ce0;--violet-soft:rgba(132,50,155,.22);
+  --accent:var(--gold);--accent-text:#16120a;--head:var(--gold);
+  --ok:#30d158;--ok-soft:rgba(48,209,88,.14);--bad:#ff5a4f;--bad-soft:rgba(220,20,60,.14);--warn:#ffb340;--warn-soft:rgba(255,179,64,.14);
+  --crimson:#DC143C;--blood:#9c0f1c;
+  --glow:0 0 0 1px rgba(132,50,155,.45),0 8px 30px rgba(132,50,155,.16);
+  --hero:linear-gradient(135deg,rgba(132,50,155,.28),rgba(212,160,23,.10) 60%,transparent);
+  --btn-border:#f5d77a;
+}
+[data-theme="gold_violett"]{
+  --bg:#09090c;--side:#0f0f14;--card:#14141a;--card2:#1b1b23;--line:#2a2a35;--line-gold:#6b5418;
+  --gold:#e3b23c;--gold-2:#f5cf6a;--gold-soft:rgba(227,178,60,.12);
+  --violet:#9b4dff;--violet-2:#c18bff;--violet-soft:rgba(155,77,255,.16);
+  --glow:0 0 0 1px rgba(155,77,255,.35),0 8px 30px rgba(155,77,255,.12);
+  --hero:linear-gradient(135deg,rgba(155,77,255,.22),rgba(227,178,60,.10) 60%,transparent);
+}
+[data-theme="gold_grau"]{
+  --bg:#18181b;--side:#141416;--card:#1f1f23;--card2:#26262b;--line:#34343b;--line-gold:#8a6a1c;
+  --text:#ececef;--muted:#a1a1aa;--gold:#e0a526;--gold-2:#f0c35a;--gold-soft:rgba(224,165,38,.12);
+  --violet:#8a8a96;--violet-2:#c9c9d2;--violet-soft:rgba(160,160,170,.14);
+  --glow:0 0 0 1px rgba(224,165,38,.30);--hero:linear-gradient(135deg,rgba(224,165,38,.14),transparent 70%);
+}
+[data-theme="klassisch"]{
+  --bg:#f5f6f8;--side:#ffffff;--card:#ffffff;--card2:#f2f4f7;--line:#d9dee6;--line-gold:#b7c3dd;
+  --text:#1d2330;--muted:#5d677a;--gold:#2457d6;--gold-2:#2457d6;--gold-soft:#e8eefc;
+  --violet:#6b2c80;--violet-2:#6b2c80;--violet-soft:#f1e6f5;--accent:#2457d6;--accent-text:#fff;--head:#1d2330;
+  --ok:#1a9a52;--ok-soft:#e5f5ec;--bad:#c4321c;--bad-soft:#fdecea;--warn:#b54708;--warn-soft:#fdf0e3;
+  --glow:0 1px 3px rgba(0,0,0,.08);--hero:none;--btn-border:#163a99;
+}

@@ -1,0 +1,47 @@
+{
+  "_hinweis": "ÖFFENTLICHE Startdaten (Online-Version auf GitHub). Allgemeine Beispiel-Liste ohne private Einträge. Eigene Daten kommen per Import (Einstellungen → Importieren) aus der lokalen Datei im Ordner PRIVAT-NICHT-HOCHLADEN.",
+  "categories": [
+    { "id": "cat_audio", "nameDe": "Audio-Apps", "nameEn": "Audio apps" },
+    { "id": "cat_banking", "nameDe": "Banking-Apps", "nameEn": "Banking apps" },
+    { "id": "cat_browser", "nameDe": "Browser-Apps", "nameEn": "Browser apps" },
+    { "id": "cat_cloud", "nameDe": "Cloud-Apps", "nameEn": "Cloud apps" },
+    { "id": "cat_emu", "nameDe": "Emulations-Apps", "nameEn": "Emulation apps" },
+    { "id": "cat_photo", "nameDe": "Foto-Apps", "nameEn": "Photo apps" },
+    { "id": "cat_ai", "nameDe": "KI-Apps", "nameEn": "AI apps" },
+    { "id": "cat_msg", "nameDe": "Messenger-Apps", "nameEn": "Messenger apps" },
+    { "id": "cat_nav", "nameDe": "Navigations-Apps", "nameEn": "Navigation apps" },
+    { "id": "cat_notes", "nameDe": "Notizen-Apps", "nameEn": "Notes apps" },
+    { "id": "cat_shop", "nameDe": "Online-Shops", "nameEn": "Online shops" },
+    { "id": "cat_social", "nameDe": "Social-Media-Apps", "nameEn": "Social media apps" },
+    { "id": "cat_games", "nameDe": "Spiele-Apps", "nameEn": "Game apps" },
+    { "id": "cat_trading", "nameDe": "Trading-Apps", "nameEn": "Trading apps" },
+    { "id": "cat_video", "nameDe": "Video-Apps", "nameEn": "Video apps" },
+    { "id": "cat_other", "nameDe": "Sonstige Apps", "nameEn": "Other apps", "isOther": true }
+  ],
+  "apps": [
+    { "id": "app_voicerec", "name": "Sprachrekorder", "categoryId": "cat_audio", "platform": "android", "status": "need", "costType": "preinstalled" },
+    { "id": "app_bank", "name": "Banking-App meiner Bank", "categoryId": "cat_banking", "platform": "both", "status": "need", "costType": "free", "hasLogin": true },
+    { "id": "app_brave", "name": "Brave", "categoryId": "cat_browser", "platform": "both", "status": "need", "costType": "free" },
+    { "id": "app_firefox", "name": "Firefox", "categoryId": "cat_browser", "platform": "both", "status": "maybe", "costType": "free" },
+    { "id": "app_cloud", "name": "Cloud-Speicher", "categoryId": "cat_cloud", "platform": "both", "status": "maybe", "costType": "subscription", "subscriptionId": "sub_cloud" },
+    { "id": "app_retroarch", "name": "RetroArch", "categoryId": "cat_emu", "platform": "both", "status": "maybe", "costType": "free" },
+    { "id": "app_gallery", "name": "Galerie", "categoryId": "cat_photo", "platform": "both", "status": "need", "costType": "preinstalled" },
+    { "id": "app_claude", "name": "Claude", "categoryId": "cat_ai", "platform": "both", "status": "need", "costType": "free", "hasLogin": true },
+    { "id": "app_chatgpt", "name": "ChatGPT", "categoryId": "cat_ai", "platform": "both", "status": "need", "costType": "free", "hasLogin": true, "minOs": { "android": "", "ios": "17" } },
+    { "id": "app_whatsapp", "name": "WhatsApp", "categoryId": "cat_msg", "platform": "both", "status": "need", "costType": "free" },
+    { "id": "app_gmaps", "name": "Google Maps", "categoryId": "cat_nav", "platform": "both", "status": "need", "costType": "free" },
+    { "id": "app_samsungnotes", "name": "Samsung Notes", "categoryId": "cat_notes", "platform": "android", "status": "need", "costType": "preinstalled" },
+    { "id": "app_applenotes", "name": "Apple Notizen", "categoryId": "cat_notes", "platform": "ios", "status": "need", "costType": "preinstalled" },
+    { "id": "app_amazon", "name": "Amazon", "categoryId": "cat_shop", "platform": "both", "status": "maybe", "costType": "free", "hasLogin": true },
+    { "id": "app_instagram", "name": "Instagram", "categoryId": "cat_social", "platform": "both", "status": "notNeeded", "costType": "free", "privacyLevel": "tracking" },
+    { "id": "app_solitaire", "name": "Solitär", "categoryId": "cat_games", "platform": "both", "status": "maybe", "costType": "free" },
+    { "id": "app_tradingview", "name": "TradingView", "categoryId": "cat_trading", "platform": "both", "status": "need", "costType": "free", "hasLogin": true },
+    { "id": "app_mt5", "name": "MetaTrader 5", "categoryId": "cat_trading", "platform": "both", "status": "need", "costType": "free", "hasLogin": true },
+    { "id": "app_youtube", "name": "YouTube", "categoryId": "cat_video", "platform": "both", "status": "need", "costType": "free" },
+    { "id": "app_music", "name": "Musik-Streaming", "categoryId": "cat_audio", "platform": "both", "status": "maybe", "costType": "subscription", "subscriptionId": "sub_music" }
+  ],
+  "subscriptions": [
+    { "id": "sub_cloud", "appId": "app_cloud", "interval": "month", "note": "Beispiel – Betrag eintragen" },
+    { "id": "sub_music", "appId": "app_music", "interval": "month", "amount": 10.99, "debitDay": 15, "since": "2025-01-15", "note": "Beispiel-Abo" }
+  ]
+}

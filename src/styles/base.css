@@ -1,0 +1,58 @@
+/* base.css – Grundgerüst: Seitenleiste wie ABEM Vault/Argos Tracker, Kopfbereich im Goldrahmen, Handy-Ansicht. */
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+a{color:var(--gold)}
+*{scrollbar-color:#4a4a52 transparent;scrollbar-width:thin}
+.shell{display:flex;min-height:100vh;position:relative;z-index:1}
+aside{width:200px;flex:none;background:var(--side);border-right:1px solid var(--line-gold);padding:12px 10px;display:flex;flex-direction:column;gap:0;position:sticky;top:0;height:100vh;overflow-y:auto}
+.brand{display:block;background:none;border:0;padding:0;margin:2px auto 12px;cursor:pointer}
+.side-logo{display:block;width:120px;height:120px}
+.nav{display:flex;flex-direction:column}
+.navbtn{display:block;width:100%;text-align:left;background:transparent;border:1.5px solid #4a4a52;color:var(--text);padding:9px 12px;border-radius:8px;font:inherit;font-weight:600;font-size:14px;line-height:1.2;margin-bottom:7px;cursor:pointer}
+.navbtn:hover{border-color:var(--gold)}
+.navbtn.on{border-color:var(--gold);color:var(--gold);background:var(--gold-soft)}
+.side-foot{margin-top:auto;padding:10px 4px 0;line-height:1.45;border-top:1px solid var(--line)}
+main{flex:1;min-width:0;padding:16px 26px 70px}
+.view{max-width:1180px;margin:0 auto;position:relative}
+/* Kopfbereich: Titel mittig, Untertitel darunter, goldener Rahmen */
+.titlebox{position:relative;max-width:1180px;margin:0 auto 14px}
+.title-frame{border:2px solid var(--gold);border-radius:14px;padding:10px 70px 12px;text-align:center;background:var(--hero),var(--card);box-shadow:var(--glow)}
+.title-frame h1{margin:0;font-size:28px;letter-spacing:4px;color:var(--gold);font-weight:800}
+.title-frame .subtitle{color:var(--violet-2);font-weight:600;font-size:13.5px;letter-spacing:.5px}
+.title-frame .subtitle2{color:var(--muted);font-size:12.5px}
+.langwrap{position:absolute;right:12px;top:12px}
+.tbtn{height:28px;border:1.5px solid var(--gold);border-radius:6px;color:var(--gold);background:var(--bg);font:inherit;font-size:12.5px;font-weight:700;padding:0 9px;cursor:pointer;letter-spacing:.5px}
+.tbtn:hover{filter:brightness(1.25)}
+.langmenu{position:absolute;right:0;top:34px;background:var(--card2);border:1.5px solid var(--gold);border-radius:8px;padding:4px;min-width:150px;z-index:30}
+.langmenu button{display:block;width:100%;text-align:left;background:none;border:1px solid transparent;color:var(--text);padding:7px 10px;border-radius:6px;cursor:pointer;font:inherit}
+.langmenu button:hover{background:var(--gold-soft);color:var(--gold);border-color:var(--line-gold)}
+.langmenu button b{color:var(--gold);display:inline-block;width:30px}
+/* Hintergrund-Logo (blass) */
+.wm{position:fixed;right:18px;bottom:18px;width:260px;height:260px;opacity:.14;pointer-events:none;z-index:0}
+h1.page{font-size:22px;color:var(--head);margin:4px 0 4px}
+.sub{color:var(--muted);margin:0 0 16px}
+.hidden{display:none!important}
+html.noinfo .i{display:none!important}
+.spacer{flex:1}
+.flex{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.muted{color:var(--muted)}.small{font-size:13px}
+.mono{font-family:Consolas,"Cascadia Mono",monospace}
+.nowrap{white-space:nowrap}
+.pre{white-space:pre-line}
+.err{color:var(--bad);font-size:13px}.okmsg{color:var(--ok);font-size:13px}
+.todo{color:var(--warn);font-weight:700}
+/* Handy */
+@media (max-width:820px){
+  .shell{flex-direction:column}
+  aside{width:auto;height:auto;position:static;border-right:0;border-bottom:1px solid var(--line-gold);padding:8px 10px;flex-direction:row;flex-wrap:wrap;align-items:center;overflow:visible}
+  .brand{margin:0 8px 0 0}.side-logo{width:44px;height:44px}
+  .nav{flex-direction:row;flex-wrap:wrap;gap:6px;flex:1}
+  .navbtn{width:auto;margin:0;padding:6px 9px;font-size:13px}
+  .side-foot{display:none}
+  main{padding:10px 10px 60px}
+  .title-frame{padding:8px 56px 10px}
+  .title-frame h1{font-size:21px;letter-spacing:2px}
+  .title-frame .subtitle{font-size:11.5px}
+  .langwrap{right:8px;top:9px}
+  .wm{width:150px;height:150px}
+}

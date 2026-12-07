@@ -1,0 +1,19 @@
+# Private Daten – NIE auf GitHub
+PRIVAT-NICHT-HOCHLADEN/
+src/data/seed-apps.json
+src/data/seed-devices.json
+AAACHILM-Claude-Code-Prompt-v5.md
+UEBERGABE.md
+PROJEKT-INFO.md
+NOTIZ_*.md
+releases/
+
+# Erzeugte Dateien / Testversionen
+build/
+src/generated/
+docs/alt/
+node_modules/
+.claude/
+
+# versehentlich erzeugte leere Testdatei
+vorschau$n.png

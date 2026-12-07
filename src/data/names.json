@@ -1,0 +1,14 @@
+{
+  "_hinweis": "Reiter „Name & Bedeutung“ (Übergabe v5, Abschnitt 5.1 Nr. 8). Jede Zeile DE und EN.",
+  "words": [
+    { "word": "Aegis", "originDe": "Griechisch (aigís)", "originEn": "Greek (aigís)", "meaningDe": "Schild von Zeus/Athene, Schutzschild", "meaningEn": "Shield of Zeus/Athena, protective shield", "whyDe": "schützt das Handy vor App-Müll", "whyEn": "protects the phone from app clutter" },
+    { "word": "Arca", "originDe": "Latein", "originEn": "Latin", "meaningDe": "Truhe, Kiste", "meaningEn": "Chest, box", "whyDe": "bewahrt alle Apps auf", "whyEn": "keeps all apps safe" },
+    { "word": "Atlas", "originDe": "Griechisch (Titan, der den Himmel trägt; auch „Kartenbuch“)", "originEn": "Greek (Titan who carries the sky; also “book of maps”)", "meaningDe": "Träger, Karte", "meaningEn": "Bearer, map", "whyDe": "Überblick über alle Geräte", "whyEn": "overview of all devices" },
+    { "word": "Codex", "originDe": "Latein", "originEn": "Latin", "meaningDe": "Buch, Gesetzbuch", "meaningEn": "Book, code of law", "whyDe": "das Regelwerk: was aufs Handy darf", "whyEn": "the rulebook: what may go on the phone" },
+    { "word": "Hermes", "originDe": "Griechisch (Götterbote)", "originEn": "Greek (messenger of the gods)", "meaningDe": "Bote, Vermittler", "meaningEn": "Messenger, mediator", "whyDe": "verbindet Geräte und Daten", "whyEn": "connects devices and data" },
+    { "word": "Index", "originDe": "Latein", "originEn": "Latin", "meaningDe": "Verzeichnis, Anzeiger", "meaningEn": "Directory, indicator", "whyDe": "Liste aller Apps", "whyEn": "list of all apps" },
+    { "word": "Ledger", "originDe": "Englisch", "originEn": "English", "meaningDe": "Hauptbuch", "meaningEn": "Ledger, main account book", "whyDe": "Buchführung über Abos und Kosten", "whyEn": "bookkeeping of subscriptions and costs" },
+    { "word": "Mobilis", "originDe": "Latein", "originEn": "Latin", "meaningDe": "beweglich", "meaningEn": "movable, mobile", "whyDe": "Mobilgeräte", "whyEn": "mobile devices" }
+  ],
+  "origins": ["Hermes Codex", "Aegis Ledger", "Atlas Index", "Arca Mobilis"]
+}

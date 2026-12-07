@@ -1,0 +1,26 @@
+<!doctype html>
+<!--
+  AAACHILM – Grundgerüst der Seite. KEINE sichtbaren Texte hier (alles in i18n/*.json).
+  tools/build.mjs ersetzt die Platzhalter:
+    %%TITLE%%  %%ICON%%  %%MANIFEST%%  %%STYLE%%  %%SCRIPT%%
+-->
+<html lang="de" data-theme="schwarz_violett">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a090c">
+<meta name="color-scheme" content="dark light">
+<title>%%TITLE%%</title>
+<link rel="icon" href="%%ICON%%" type="image/svg+xml">
+%%MANIFEST%%
+<style>
+%%STYLE%%
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+%%SCRIPT%%
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+  "_hinweis": "ÖFFENTLICHE Startgeräte (Beispiele mit Herstellerdaten, keine persönlichen Angaben, keine Rufnummern).",
+  "devices": [
+    {
+      "id": "dev_example_old", "name": "Beispiel: Samsung Galaxy A11", "maker": "Samsung", "model": "Galaxy A11", "os": "android",
+      "status": "active", "role": "daily", "plannedRole": "backupHome",
+      "specs": { "memoryType": "eMMC", "ipRatings": [], "ipNote": "kein IP-Schutz", "port": "USB-C 2.0", "wiredW": 15, "cooling": "none", "headphoneJack": true },
+      "ram": { "physicalGb": 2, "virtualAvailable": true, "virtualStepsGb": [2, 4], "virtualCurrentGb": 4, "note": "Samsung „RAM Plus“" },
+      "battery": { "typicalMah": 4000, "minMah": 3900 },
+      "charger": { "volt": 9, "amp": 1.67 },
+      "software": { "osVersion": "12", "skin": "One UI Core", "skinVersion": "4.1", "patchDate": "2023-11-01", "maxOsVersion": "12", "receivesUpdates": false },
+      "sdSlot": { "present": true, "maxGb": 512 },
+      "internal": { "totalGb": 32, "usedGb": 29 },
+      "extraStorages": [
+        { "id": "sto_example_sd", "label": "", "type": "microSD", "connector": "microSD-Slot", "totalGb": 64, "usedGb": 21, "connected": true }
+      ],
+      "simCapacity": { "physical": 2, "esim": 0 },
+      "simSlots": [
+        { "id": "sim_example_1", "label": "SIM 1", "kind": "physical", "occupied": true, "status": "active", "plan": "contract" },
+        { "id": "sim_example_2", "label": "SIM 2", "kind": "physical", "occupied": false, "status": "inactive" }
+      ]
+    },
+    {
+      "id": "dev_example_new", "name": "Beispiel: Nubia RedMagic 12 Pro", "maker": "Nubia", "model": "RedMagic 12 Pro", "os": "android",
+      "status": "planned", "role": "daily",
+      "specs": { "chip": "Snapdragon 8 Elite Extreme Gen 6", "memoryType": "UFS 4.1 Pro", "ipRatings": ["IP68", "IP69"], "ipNote": "Lüfter separat IPX8", "port": "USB-C", "wiredW": 80, "wireless": true, "wirelessW": 80, "cooling": "liquidFan" },
+      "ram": { "physicalGb": 16 },
+      "sdSlot": { "present": false },
+      "internal": { "totalGb": 512 },
+      "simCapacity": { "physical": 2, "esim": 0 }
+    }
+  ],
+  "deviceApps": [
+    { "id": "da_ex_tv", "deviceId": "dev_example_old", "appId": "app_tradingview", "installed": "yes", "performance": "unusable", "perfNote": "lange Ladezeiten auf altem Gerät" },
+    { "id": "da_ex_wa", "deviceId": "dev_example_old", "appId": "app_whatsapp", "installed": "yes", "performance": "laggy" },
+    { "id": "da_ex_yt", "deviceId": "dev_example_old", "appId": "app_youtube", "installed": "yes", "performance": "noLag" },
+    { "id": "da_ex_ra", "deviceId": "dev_example_old", "appId": "app_retroarch", "installed": "uninstalled", "performance": "crashes" }
+  ]
+}

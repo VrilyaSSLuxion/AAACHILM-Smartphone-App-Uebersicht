@@ -1,0 +1,14 @@
+{
+  "_hinweis": "Startinhalt „Für später geplant“ (Übergabe v5, Abschnitt 11 + 3 + 8 + 9). Eigene Einträge legt der Nutzer in der App an.",
+  "items": [
+    { "id": "plan_apk", "textDe": "Android-App (APK) mit echten Hintergrund-Erinnerungen (z. B. über Capacitor), später iPhone", "textEn": "Android app (APK) with real background reminders (e.g. via Capacitor), later iPhone" },
+    { "id": "plan_cloud", "textDe": "Google Drive und web.de-Online-Speicher als Speicherziel", "textEn": "Google Drive and web.de online storage as save target" },
+    { "id": "plan_costday", "textDe": "Vorschlag: pro Gerät Kaufpreis + Kaufdatum → „Kosten pro Tag“ (z. B. 1.000 € auf 1.000 Tage = 1 €/Tag)", "textEn": "Suggestion: purchase price + date per device → “cost per day” (e.g. €1,000 over 1,000 days = €1/day)" },
+    { "id": "plan_accessories", "textDe": "Vorschlag: Zubehör pro Gerät (Displayschutz, Hülle mit Klappe usw.) als Checkliste", "textEn": "Suggestion: accessories per device (screen protector, flip case etc.) as checklist" },
+    { "id": "plan_storage", "textDe": "Vorschlag: Speicherbedarf aller gewünschten Apps addieren und mit dem Gerätespeicher vergleichen", "textEn": "Suggestion: add up storage needs of all wanted apps and compare with device storage" },
+    { "id": "plan_compare", "textDe": "Vorschlag: Geräte-Vergleich nebeneinander (z. B. RedMagic 12 Pro vs. Xperia 1 VIII: Chip, RAM, Speicher, SD-Slot, IP, Preis, Kosten pro Tag)", "textEn": "Suggestion: side-by-side device comparison (e.g. RedMagic 12 Pro vs. Xperia 1 VIII: chip, RAM, storage, SD slot, IP, price, cost per day)" },
+    { "id": "plan_autofetch", "textDe": "Automatischer Abruf von Gerätedaten (IP-Klasse usw.) aus dem Internet – nur mit verlässlicher, kostenloser Quelle (vorher klären)", "textEn": "Automatic retrieval of device data (IP rating etc.) from the internet – only with a reliable, free source (clarify first)" },
+    { "id": "plan_applist", "textDe": "Idee aus „Ähnliche Programme“: App-Liste eines Geräts (z. B. aus App Manager) als Datei importieren", "textEn": "Idea from “Similar programs”: import a device's app list (e.g. from App Manager) as a file" },
+    { "id": "plan_warranty", "textDe": "Idee aus „Ähnliche Programme“: Garantie-Ende pro Gerät mit Erinnerung", "textEn": "Idea from “Similar programs”: warranty end per device with reminder" }
+  ]
+}
