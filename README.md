@@ -5,7 +5,7 @@
 Welche Apps brauche ich wirklich – auf welchem Handy, wie gut laufen sie, wie voll ist der Speicher, welche Abos laufen?</p>
 
 <p align="center">
-<a href="https://vrilyassluxion.github.io/aaachilm/"><b>▶ App online öffnen</b></a> ·
+<a href="https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/"><b>▶ App online öffnen</b></a> ·
 <a href="versionen/v1/AAACHILM-v1.html">⬇ Offline-Datei v1</a> ·
 <a href="CHAT-ZUSAMMENFASSUNG.md">Wie es gebaut wurde</a> ·
 <a href="README.en.md">English</a>
@@ -46,13 +46,13 @@ Neue Handys werden schnell mit Apps zugemüllt, die man nie benutzt. AAACHILM h�
 
 | Version | Datum | Online | Download | Änderungen |
 |---|---|---|---|---|
-| **v1** | 07.12.2026 | [öffnen](https://vrilyassluxion.github.io/aaachilm/v1/) | [AAACHILM-v1.html](versionen/v1/AAACHILM-v1.html) · [mit SheetJS](versionen/v1/AAACHILM-v1-SheetJS.html) | [AENDERUNGEN_v1](versionen/v1/AENDERUNGEN_v1.md) |
+| **v1** | 07.12.2026 | [öffnen](https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/v1/) | [AAACHILM-v1.html](versionen/v1/AAACHILM-v1.html) · [mit SheetJS](versionen/v1/AAACHILM-v1-SheetJS.html) | [AENDERUNGEN_v1](versionen/v1/AENDERUNGEN_v1.md) |
 
 Jede Version bleibt erhalten (`versionen/v1`, `v2`, `v3` …), nichts wird überschrieben.
 
 ## Benutzen
 
-1. **Online:** https://vrilyassluxion.github.io/aaachilm/ – auf dem Handy im Browser-Menü *„Zum Startbildschirm hinzufügen“*.
+1. **Online:** https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/ – auf dem Handy im Browser-Menü *„Zum Startbildschirm hinzufügen“*.
 2. **Offline:** `AAACHILM-v1.html` herunterladen und doppelklicken.
 3. Die App startet mit **Beispieldaten**. Eigene Daten: *Einstellungen → Speichern & Sicherung → Importieren (JSON)* → **Ersetzen** oder **Zusammenführen**.
 

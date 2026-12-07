@@ -47,7 +47,7 @@ Claude testete die App im eingebauten Browser – am PC, in Handy-Größe, auf D
 Für die Veröffentlichung wurde die App aufgeteilt:
 - **Online** startet sie mit allgemeinen Beispieldaten (keine privaten Einträge).
 - **Eigene Daten** liegen nur lokal als Import-Datei und werden in der App über *Einstellungen → Importieren* geladen.
-- Jede Version bleibt erhalten: `versionen/v1`, `v2`, … und online unter `…/aaachilm/v1/` usw.
+- Jede Version bleibt erhalten: `versionen/v1`, `v2`, … und online unter `…/AAACHILM-Smartphone-App-Uebersicht/v1/` usw.
 - Vorschaubilder werden automatisch erzeugt (`tools/make-screenshots.mjs`).
 
 ## Zahlen zu v1

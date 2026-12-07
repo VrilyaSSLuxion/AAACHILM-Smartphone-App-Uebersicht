@@ -155,7 +155,7 @@ if (!RELEASE) {
     fs.writeFileSync(target, content);
   }
   for (const icon of ['icon-192.png', 'icon-512.png']) fs.copyFileSync(path.join(SRC, 'assets/logos', icon), path.join(docs, icon));
-  // Jede Version bleibt online erreichbar: …/aaachilm/v1/, …/v2/ usw. (neue Ordner, nie überschrieben)
+  // Jede Version bleibt online erreichbar: …/AAACHILM-Smartphone-App-Uebersicht/v1/, …/v2/ usw. (neue Ordner, nie überschrieben)
   const vDir = path.join(docs, `v${V}`);
   if (!fs.existsSync(vDir)) {
     fs.mkdirSync(vDir, { recursive: true });
