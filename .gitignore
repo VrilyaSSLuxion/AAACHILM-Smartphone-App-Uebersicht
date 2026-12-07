@@ -17,3 +17,6 @@ node_modules/
 
 # versehentlich erzeugte leere Testdatei
 vorschau$n.png
+
+# Kompletter Chat-Verlauf (enthält Privates) – nur lokal
+chat/
