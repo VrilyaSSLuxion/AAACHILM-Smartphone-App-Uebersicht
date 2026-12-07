@@ -54,7 +54,7 @@ export class SubscriptionsView {
     const calOn = ctx.settings.get('reminders.calendarButton') && !ctx.settings.get('reminders.inAppOnly');
     const subs = ctx.i18n.sortBy(ctx.dc.data.subscriptions, (s) => ctx.reminders.subName(ctx.dc.data, s));
     if (!subs.length) return h('p', { class: 'muted' }, t('subs.none'));
-    return h('div', { class: 'scrollx' }, h('table', { class: 'vtbl' },
+    return h('div', { class: 'scrollx' }, h('table', { class: 'vtbl subs-tbl' },
       h('thead', null, h('tr', null, ['field.sub.label', 'field.sub.amount', 'field.sub.debitDay', 'field.sub.since', 'subs.runningFor', 'field.sub.renewsOn', 'field.sub.cancelBy', 'field.sub.paymentMethod', 'subs.actions'].map((k) => h('th', null, t(k))))),
       h('tbody', null, subs.map((s) => h('tr', { class: s.active ? '' : 'inactive' },
         h('td', null, h('b', null, ctx.reminders.subName(ctx.dc.data, s)), !s.active ? [' ', pill(t('subs.inactive'), 'muted')] : null, s.note ? h('div', { class: 'small muted' }, s.note) : null),
@@ -65,10 +65,11 @@ export class SubscriptionsView {
         h('td', null, s.renewsOn ? f.date(s.renewsOn) : '–'),
         h('td', null, s.cancelBy ? f.date(s.cancelBy) : s.noticePeriod || '–'),
         h('td', null, s.paymentMethod || '–'),
-        h('td', { class: 'nowrap' },
+        // v2: Knöpfe brechen bei wenig Platz in die nächste Zeile um, statt rechts abgeschnitten zu werden
+        h('td', { class: 'acts-cell' }, h('div', { class: 'acts' },
           btn('common.edit', () => this.editSub(s.id), { kind: 'ghost', small: true }),
           calOn ? btn('common.toCalendar', () => { const n = ctx.subCtl.downloadIcs(s.id); if (!n) toast(t('subs.icsNoDate'), 'err'); }, { kind: 'ghost', small: true, titleKey: 'info.subs.ics' }) : null,
-          btn('common.delete', () => this.deleteSub(s.id), { kind: 'danger', small: true })))))));
+          btn('common.delete', () => this.deleteSub(s.id), { kind: 'danger', small: true }))))))));
   }
 
   /** Karte „Erinnerungsplan“. @returns {HTMLElement} */

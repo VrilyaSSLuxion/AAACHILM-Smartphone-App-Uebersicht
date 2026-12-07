@@ -24,7 +24,7 @@ export const APP_CONFIG = Object.freeze({
   shortName: 'AAACHILM',
   nameWords: ['Aegis', 'Arca', 'Atlas', 'Codex', 'Hermes', 'Index', 'Ledger', 'Mobilis'],
   fileSlug: 'AAACHILM',
-  appVersion: 1,
+  appVersion: 2,
   schemaVersion: 1,
   githubUser: 'VrilyaSSLuxion',
 });

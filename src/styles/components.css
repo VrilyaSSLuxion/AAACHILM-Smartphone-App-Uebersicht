@@ -135,6 +135,12 @@ select.perf.ok{border-color:var(--ok);color:var(--ok)}select.perf.warn{border-co
 .due-list{margin:0;padding-left:22px;line-height:1.8}
 .due-list li.soon{color:var(--warn);font-weight:600}
 tr.inactive{opacity:.55}
+/* v2: Aktions-Knöpfe in Tabellen umbrechen statt abschneiden */
+.acts{display:flex;flex-direction:column;align-items:stretch;gap:6px}
+.acts .btn{justify-content:center;white-space:normal;text-align:center;line-height:1.25}
+.acts-cell{width:1%}
+.vtbl.subs-tbl th{white-space:normal;vertical-align:bottom}
+.scrollx{padding-bottom:2px}
 /* ---------- Tabellen ---------- */
 .scrollx{overflow:auto;border-radius:10px}
 .vtbl,.ptable,.stable{width:100%;border-collapse:collapse;background:var(--card)}
