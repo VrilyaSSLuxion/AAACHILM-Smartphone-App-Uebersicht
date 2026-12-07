@@ -75,7 +75,7 @@ export class DevicesView {
 
   /** @param {string} titleKey @param {string|null} infoKey @param {import('./components/dom.js').Child[]} body @param {HTMLElement[]} [actions] */
   block(titleKey, infoKey, body, actions = []) {
-    return h('div', { class: 'block' }, h('h3', null, t(titleKey), infoKey ? info(infoKey) : null, h('span', { class: 'spacer' }), ...actions), ...body);
+    return h('div', { class: 'block' }, h('h3', null, h('span', { class: 'blk-title' }, t(titleKey), infoKey ? info(infoKey) : null), h('span', { class: 'spacer' }), ...actions), ...body);
   }
 
   /** @param {import('../models/Device.js').Device} d */
@@ -213,7 +213,7 @@ export class DevicesView {
           h('button', { type: 'button', class: 'mini danger', title: t('common.delete'), 'aria-label': t('common.delete'), on: { click: () => this.deleteSub(d.id, 'simSlots', s.id) } }, '🗑')));
     });
     return h('div', { class: 'block wide' },
-      h('h3', null, t('devices.sims'), info('info.device.sim'), h('span', { class: 'sim-sum' }, t('devices.simSummary', { kind: t(sum.kindKey), used: sum.used, total: sum.total })),
+      h('h3', null, h('span', { class: 'blk-title' }, t('devices.sims'), info('info.device.sim')), h('span', { class: 'sim-sum' }, t('devices.simSummary', { kind: t(sum.kindKey), used: sum.used, total: sum.total })),
         h('span', { class: 'spacer' }), d.simSlots.some((s) => s.number) ? eye : null,
         btn('devices.addSim', () => this.editSub(d.id, 'simSlots', null), { kind: 'ghost', small: true, icon: '+' })),
       ...rows);
@@ -230,7 +230,7 @@ export class DevicesView {
         h('button', { type: 'button', class: 'mini danger', title: t('common.delete'), 'aria-label': t('common.delete'), on: { click: () => this.deleteSub(d.id, 'recoveryAccounts', r.id) } }, '🗑')));
     });
     return h('div', { class: 'block wide' },
-      h('h3', null, t('devices.recovery'), info('info.device.recovery'), h('span', { class: 'spacer' }),
+      h('h3', null, h('span', { class: 'blk-title' }, t('devices.recovery'), info('info.device.recovery')), h('span', { class: 'spacer' }),
         btn('devices.addRecovery', () => this.editSub(d.id, 'recoveryAccounts', null), { kind: 'ghost', small: true, icon: '+' })),
       rows.length ? rows : h('p', { class: 'muted small' }, t('devices.recoveryNone')));
   }
@@ -248,7 +248,7 @@ export class DevicesView {
         btn('devices.markDone', () => ctx.devCtl.markDone(d.id, type), { kind: 'ghost', small: true }),
         !this.calendarOff() ? btn('common.toCalendar', () => ctx.subCtl.downloadIntervalIcs(`${d.id}-${k}`, tk.intervalDays, t(`ics.backup.${k}`, { device: d.name })), { kind: 'ghost', small: true }) : null);
     };
-    return h('div', { class: 'block wide' }, h('h3', null, t('devices.backupTitle'), info('info.device.backup')),
+    return h('div', { class: 'block wide' }, h('h3', null, h('span', { class: 'blk-title' }, t('devices.backupTitle'), info('info.device.backup'))),
       ctx.settings.get('reminders.backupDevice') ? [task('charge', 'backupCharge'), task('updates', 'backupUpdates')] : h('p', { class: 'muted small' }, t('devices.backupOff')));
   }
 
